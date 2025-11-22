@@ -4,6 +4,9 @@ The Software Management & Planning Tool is a sophisticated, client-side **SPA (S
 
 🚀 **Zero-Backend Architecture**: This tool runs entirely in your browser. All data is persisted securely in your local storage. No servers, no setup, no data leaks.
 
+<img width="1045" height="974" alt="Screenshot 2025-11-22 at 15 02 36" src="https://github.com/user-attachments/assets/6fe21b8f-9d49-4f74-b0e1-c3d618030445" />
+
+
 ---
 
 ## 🌟 Key Features
